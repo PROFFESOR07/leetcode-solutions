@@ -14,6 +14,7 @@ Timeline of all solved questions (ordered by ID):
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | **Hard** | Linked List, Recursion | `C++` | [View Solution](../solutions/Linked_List/0025_Reverse_Nodes_in_k_Group/solution.cpp) | 23 Jun 2026 |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | **Easy** | Array, Two Pointers | `C++` | [View Solution](../solutions/Array/0027_Remove_Element/solution.cpp) | 24 Jun 2026 |
 | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | **Medium** | Array, Backtracking | `C++` | [View Solution](../solutions/Array/0039_Combination_Sum/solution.cpp) | 25 Jun 2026 |
+| 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | **Medium** | Array, Backtracking | `C++` | [View Solution](../solutions/Array/0040_Combination_Sum_II/solution.cpp) | 2 Jul 2026 |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | **Medium** | Math, Recursion | `C` | [View Solution](../solutions/Math/0050_Powx_n/solution.c) | 22 Jun 2026 |
 | 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | **Medium** | Linked List, Two Pointers | `C++` | [View Solution](../solutions/Linked_List/0061_Rotate_List/solution.cpp) | 22 Jun 2026 |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | **Easy** | Array, Dynamic Programming | `C++` | [View Solution](../solutions/Array/0121_Best_Time_to_Buy_and_Sell_Stock/solution.cpp) | 25 Jun 2026 |

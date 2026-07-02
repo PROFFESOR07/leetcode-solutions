@@ -738,6 +738,22 @@
       "languages": [
         "c++"
       ]
+    },
+    {
+      "id": "40",
+      "title": "Combination Sum II",
+      "slug": "combination-sum-ii",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Backtracking"
+      ],
+      "patterns": [
+        "Backtracking"
+      ],
+      "languages": [
+        "c++"
+      ]
     }
   ]
 }

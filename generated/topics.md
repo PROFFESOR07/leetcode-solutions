@@ -8,14 +8,14 @@
 | Database | `12` | `12` | `100%` |
 | Math | `10` | `10` | `100%` |
 | Recursion | `8` | `8` | `100%` |
+| Array | `9` | `7` | `78%` |
 | String | `7` | `7` | `100%` |
-| Array | `8` | `6` | `75%` |
 | Two Pointers | `6` | `6` | `100%` |
 | Hash Table | `6` | `4` | `67%` |
 | Shell | `4` | `4` | `100%` |
 | Linked List | `3` | `3` | `100%` |
 | Dynamic Programming | `3` | `3` | `100%` |
-| Backtracking | `2` | `2` | `100%` |
+| Backtracking | `3` | `3` | `100%` |
 | Bit Manipulation | `2` | `2` | `100%` |
 | Brainteaser | `1` | `1` | `100%` |
 | Game Theory | `1` | `1` | `100%` |

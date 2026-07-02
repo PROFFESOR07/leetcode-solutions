@@ -874,5 +874,21 @@
     "runtime": "4 ms",
     "memory": "40.1 MB",
     "path": "solutions/Array/0238_Product_of_Array_Except_Self/solution.cpp"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "40",
+    "title": "Combination Sum II",
+    "slug": "combination-sum-ii",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Backtracking"
+    ],
+    "language": "C++",
+    "timestamp": "2026-07-02T17:18:54.046Z",
+    "runtime": "4 ms",
+    "memory": "13.9 MB",
+    "path": "solutions/Array/0040_Combination_Sum_II/solution.cpp"
   }
 ]

@@ -694,5 +694,17 @@
     "runtime": "4 ms",
     "memory": "40.1 MB",
     "timestamp": "2026-07-01T08:56:14.930Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "40",
+    "title": "Combination Sum II",
+    "slug": "combination-sum-ii",
+    "difficulty": "Medium",
+    "language": "C++",
+    "verdict": "Accepted",
+    "runtime": "4 ms",
+    "memory": "13.9 MB",
+    "timestamp": "2026-07-02T17:18:54.046Z"
   }
 ]
