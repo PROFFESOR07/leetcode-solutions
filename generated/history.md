@@ -34,6 +34,7 @@ Timeline of all solved questions (ordered by ID):
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | **Easy** | Math, Dynamic Programming, Recursion, Memoization | `C++` | [View Solution](../solutions/Math/0509_Fibonacci_Number/solution.cpp) | 27 Jun 2026 |
 | 520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | **Easy** | String | `C++` | [View Solution](../solutions/String/0520_Detect_Capital/solution.cpp) | 30 Jun 2026 |
 | 541 | [Reverse String II](https://leetcode.com/problems/reverse-string-ii/) | **Easy** | Two Pointers, String | `C++` | [View Solution](../solutions/Two_Pointers/0541_Reverse_String_II/solution.cpp) | 28 Jun 2026 |
+| 570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | **Medium** | Database | `MySQL` | [View Solution](../solutions/Database/0570_Managers_with_at_Least_5_Direct_Reports/solution.sql) | 3 Jul 2026 |
 | 577 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/) | **Easy** | Database | `MySQL` | [View Solution](../solutions/Database/0577_Employee_Bonus/solution.sql) | 30 Jun 2026 |
 | 584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | **Easy** | Database | `MySQL` | [View Solution](../solutions/Database/0584_Find_Customer_Referee/solution.sql) | 26 Jun 2026 |
 | 595 | [Big Countries](https://leetcode.com/problems/big-countries/) | **Easy** | Database | `MySQL` | [View Solution](../solutions/Database/0595_Big_Countries/solution.sql) | 26 Jun 2026 |

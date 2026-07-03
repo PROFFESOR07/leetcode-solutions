@@ -706,5 +706,17 @@
     "runtime": "4 ms",
     "memory": "13.9 MB",
     "timestamp": "2026-07-02T17:18:54.046Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "570",
+    "title": "Managers with at Least 5 Direct Reports",
+    "slug": "managers-with-at-least-5-direct-reports",
+    "difficulty": "Medium",
+    "language": "MySQL",
+    "verdict": "Accepted",
+    "runtime": "386 ms",
+    "memory": "0B",
+    "timestamp": "2026-07-03T15:58:03.841Z"
   }
 ]

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-07-02T17:19:00.293Z",
-  "totalSolved": 57,
+  "lastUpdated": "2026-07-03T15:58:09.251Z",
+  "totalSolved": 58,
   "languages": {
     "cpp": 25,
     "c": 1,
     "pythondata": 15,
-    "mysql": 12,
+    "mysql": 13,
     "bash": 4
   },
   "files": {
@@ -66,17 +66,18 @@
     "520_cpp": "solutions/String/0520_Detect_Capital/solution.cpp",
     "1280_mysql": "solutions/Database/1280_Students_and_Examinations/solution.sql",
     "238_cpp": "solutions/Array/0238_Product_of_Array_Except_Self/solution.cpp",
-    "40_cpp": "solutions/Array/0040_Combination_Sum_II/solution.cpp"
+    "40_cpp": "solutions/Array/0040_Combination_Sum_II/solution.cpp",
+    "570_mysql": "solutions/Database/0570_Managers_with_at_Least_5_Direct_Reports/solution.sql"
   },
   "analytics": {
     "streaks": {
-      "currentStreak": 11,
-      "bestStreak": 11,
-      "lastSolveDate": "2026-07-02"
+      "currentStreak": 12,
+      "bestStreak": 12,
+      "lastSolveDate": "2026-07-03"
     },
     "difficulties": {
       "easy": 44,
-      "medium": 12,
+      "medium": 13,
       "hard": 1
     },
     "topics": {
@@ -145,8 +146,8 @@
         "accepted": 15
       },
       "Database": {
-        "attempted": 12,
-        "accepted": 12
+        "attempted": 13,
+        "accepted": 13
       },
       "Shell": {
         "attempted": 4,

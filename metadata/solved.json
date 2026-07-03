@@ -890,5 +890,20 @@
     "runtime": "4 ms",
     "memory": "13.9 MB",
     "path": "solutions/Array/0040_Combination_Sum_II/solution.cpp"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "570",
+    "title": "Managers with at Least 5 Direct Reports",
+    "slug": "managers-with-at-least-5-direct-reports",
+    "difficulty": "Medium",
+    "topics": [
+      "Database"
+    ],
+    "language": "MySQL",
+    "timestamp": "2026-07-03T15:58:03.841Z",
+    "runtime": "386 ms",
+    "memory": "0B",
+    "path": "solutions/Database/0570_Managers_with_at_Least_5_Direct_Reports/solution.sql"
   }
 ]
