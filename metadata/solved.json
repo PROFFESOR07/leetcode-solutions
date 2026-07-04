@@ -905,5 +905,20 @@
     "runtime": "386 ms",
     "memory": "0B",
     "path": "solutions/Database/0570_Managers_with_at_Least_5_Direct_Reports/solution.sql"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1934",
+    "title": "Confirmation Rate",
+    "slug": "confirmation-rate",
+    "difficulty": "Medium",
+    "topics": [
+      "Database"
+    ],
+    "language": "MySQL",
+    "timestamp": "2026-07-04T14:41:42.504Z",
+    "runtime": "1575 ms",
+    "memory": "0B",
+    "path": "solutions/Database/1934_Confirmation_Rate/solution.sql"
   }
 ]

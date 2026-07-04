@@ -6,6 +6,6 @@ Distribution of solved problems:
 | :--- | :--- |
 | CPP | `25` |
 | PYTHONDATA | `15` |
-| MYSQL | `13` |
+| MYSQL | `14` |
 | BASH | `4` |
 | C | `1` |
