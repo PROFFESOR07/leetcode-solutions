@@ -780,6 +780,19 @@
       "languages": [
         "mysql"
       ]
+    },
+    {
+      "id": "620",
+      "title": "Not Boring Movies",
+      "slug": "not-boring-movies",
+      "difficulty": "Easy",
+      "topics": [
+        "Database"
+      ],
+      "patterns": [],
+      "languages": [
+        "mysql"
+      ]
     }
   ]
 }

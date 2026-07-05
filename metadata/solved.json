@@ -920,5 +920,20 @@
     "runtime": "1575 ms",
     "memory": "0B",
     "path": "solutions/Database/1934_Confirmation_Rate/solution.sql"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "620",
+    "title": "Not Boring Movies",
+    "slug": "not-boring-movies",
+    "difficulty": "Easy",
+    "topics": [
+      "Database"
+    ],
+    "language": "MySQL",
+    "timestamp": "2026-07-05T11:10:20.545Z",
+    "runtime": "273 ms",
+    "memory": "0B",
+    "path": "solutions/Database/0620_Not_Boring_Movies/solution.sql"
   }
 ]

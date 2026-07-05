@@ -730,5 +730,17 @@
     "runtime": "1575 ms",
     "memory": "0B",
     "timestamp": "2026-07-04T14:41:42.504Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "620",
+    "title": "Not Boring Movies",
+    "slug": "not-boring-movies",
+    "difficulty": "Easy",
+    "language": "MySQL",
+    "verdict": "Accepted",
+    "runtime": "273 ms",
+    "memory": "0B",
+    "timestamp": "2026-07-05T11:10:20.545Z"
   }
 ]
