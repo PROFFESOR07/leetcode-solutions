@@ -793,6 +793,22 @@
       "languages": [
         "mysql"
       ]
+    },
+    {
+      "id": "1025",
+      "title": "Divisor Game",
+      "slug": "divisor-game",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "Dynamic Programming",
+        "Brainteaser",
+        "Game Theory"
+      ],
+      "patterns": [],
+      "languages": [
+        "c++"
+      ]
     }
   ]
 }

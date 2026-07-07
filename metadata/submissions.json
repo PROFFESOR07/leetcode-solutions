@@ -742,5 +742,17 @@
     "runtime": "273 ms",
     "memory": "0B",
     "timestamp": "2026-07-05T11:10:20.545Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1025",
+    "title": "Divisor Game",
+    "slug": "divisor-game",
+    "difficulty": "Easy",
+    "language": "C++",
+    "verdict": "Accepted",
+    "runtime": "0 ms",
+    "memory": "7.7 MB",
+    "timestamp": "2026-07-07T16:54:26.958Z"
   }
 ]

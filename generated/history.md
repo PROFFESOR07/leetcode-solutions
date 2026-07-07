@@ -39,6 +39,7 @@ Timeline of all solved questions (ordered by ID):
 | 584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | **Easy** | Database | `MySQL` | [View Solution](../solutions/Database/0584_Find_Customer_Referee/solution.sql) | 26 Jun 2026 |
 | 595 | [Big Countries](https://leetcode.com/problems/big-countries/) | **Easy** | Database | `MySQL` | [View Solution](../solutions/Database/0595_Big_Countries/solution.sql) | 26 Jun 2026 |
 | 620 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/) | **Easy** | Database | `MySQL` | [View Solution](../solutions/Database/0620_Not_Boring_Movies/solution.sql) | 5 Jul 2026 |
+| 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | **Easy** | Math, Dynamic Programming, Brainteaser, Game Theory | `C++` | [View Solution](../solutions/Math/1025_Divisor_Game/solution.cpp) | 7 Jul 2026 |
 | 1068 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) | **Easy** | Database | `MySQL` | [View Solution](../solutions/Database/1068_Product_Sales_Analysis_I/solution.sql) | 26 Jun 2026 |
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/) | **Easy** | Database | `MySQL` | [View Solution](../solutions/Database/1148_Article_Views_I/solution.sql) | 26 Jun 2026 |
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | **Easy** | Database | `MySQL` | [View Solution](../solutions/Database/1280_Students_and_Examinations/solution.sql) | 1 Jul 2026 |
