@@ -953,5 +953,20 @@
     "runtime": "0 ms",
     "memory": "7.7 MB",
     "path": "solutions/Math/1025_Divisor_Game/solution.cpp"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1251",
+    "title": "Average Selling Price",
+    "slug": "average-selling-price",
+    "difficulty": "Easy",
+    "topics": [
+      "Database"
+    ],
+    "language": "MySQL",
+    "timestamp": "2026-07-22T07:43:15.572Z",
+    "runtime": "868 ms",
+    "memory": "0B",
+    "path": "solutions/Database/1251_Average_Selling_Price/solution.sql"
   }
 ]

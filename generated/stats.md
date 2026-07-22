@@ -4,9 +4,9 @@
 
 | Difficulty | Solved | Percentage | Progress Bar |
 | :--- | :--- | :--- | :--- |
-| 🟢 **Easy** | `46` | `75%` | `███████████████░░░░░` |
+| 🟢 **Easy** | `47` | `76%` | `███████████████░░░░░` |
 | 🟡 **Medium** | `14` | `23%` | `█████░░░░░░░░░░░░░░░` |
 | 🔴 **Hard** | `1` | `2%` | `░░░░░░░░░░░░░░░░░░░░` |
-| **Total** | `61` | `100%` | |
+| **Total** | `62` | `100%` | |
 
 *Note: Percentages represent relative distribution.*

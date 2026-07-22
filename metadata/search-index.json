@@ -809,6 +809,19 @@
       "languages": [
         "c++"
       ]
+    },
+    {
+      "id": "1251",
+      "title": "Average Selling Price",
+      "slug": "average-selling-price",
+      "difficulty": "Easy",
+      "topics": [
+        "Database"
+      ],
+      "patterns": [],
+      "languages": [
+        "mysql"
+      ]
     }
   ]
 }

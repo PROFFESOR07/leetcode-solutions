@@ -754,5 +754,17 @@
     "runtime": "0 ms",
     "memory": "7.7 MB",
     "timestamp": "2026-07-07T16:54:26.958Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1251",
+    "title": "Average Selling Price",
+    "slug": "average-selling-price",
+    "difficulty": "Easy",
+    "language": "MySQL",
+    "verdict": "Accepted",
+    "runtime": "868 ms",
+    "memory": "0B",
+    "timestamp": "2026-07-22T07:43:15.572Z"
   }
 ]

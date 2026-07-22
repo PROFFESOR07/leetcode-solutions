@@ -4,8 +4,8 @@
 
 | Topic | Attempted | Accepted | Acceptance Rate |
 | :--- | :--- | :--- | :--- |
+| Database | `16` | `16` | `100%` |
 | Uncategorized | `15` | `15` | `100%` |
-| Database | `15` | `15` | `100%` |
 | Math | `11` | `11` | `100%` |
 | Recursion | `8` | `8` | `100%` |
 | Array | `9` | `7` | `78%` |
@@ -30,5 +30,5 @@
 
 * **Strongest Topics (>=3 solves)**: `Linked List`, `Math`, `Recursion` 💪
 * **Weakest Topics (>=3 attempts)**: `Hash Table`, `Array`, `Linked List` ⚠️
-* **Most Practiced Topics**: `Uncategorized`, `Database`, `Math` 🚀
+* **Most Practiced Topics**: `Database`, `Uncategorized`, `Math` 🚀
 * **Least Practiced Topics**: `Divide and Conquer`, `Sorting`, `Counting` 🔍
