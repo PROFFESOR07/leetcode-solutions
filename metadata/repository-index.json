@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-07-22T07:43:22.324Z",
-  "totalSolved": 62,
+  "lastUpdated": "2026-07-23T06:01:33.900Z",
+  "totalSolved": 63,
   "languages": {
     "cpp": 26,
     "c": 1,
     "pythondata": 15,
-    "mysql": 16,
+    "mysql": 17,
     "bash": 4
   },
   "files": {
@@ -71,16 +71,17 @@
     "1934_mysql": "solutions/Database/1934_Confirmation_Rate/solution.sql",
     "620_mysql": "solutions/Database/0620_Not_Boring_Movies/solution.sql",
     "1025_cpp": "solutions/Math/1025_Divisor_Game/solution.cpp",
-    "1251_mysql": "solutions/Database/1251_Average_Selling_Price/solution.sql"
+    "1251_mysql": "solutions/Database/1251_Average_Selling_Price/solution.sql",
+    "1075_mysql": "solutions/Database/1075_Project_Employees_I/solution.sql"
   },
   "analytics": {
     "streaks": {
-      "currentStreak": 1,
+      "currentStreak": 2,
       "bestStreak": 14,
-      "lastSolveDate": "2026-07-22"
+      "lastSolveDate": "2026-07-23"
     },
     "difficulties": {
-      "easy": 47,
+      "easy": 48,
       "medium": 14,
       "hard": 1
     },
@@ -150,8 +151,8 @@
         "accepted": 15
       },
       "Database": {
-        "attempted": 16,
-        "accepted": 16
+        "attempted": 17,
+        "accepted": 17
       },
       "Shell": {
         "attempted": 4,

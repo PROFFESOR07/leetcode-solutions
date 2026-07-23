@@ -822,6 +822,19 @@
       "languages": [
         "mysql"
       ]
+    },
+    {
+      "id": "1075",
+      "title": "Project Employees I",
+      "slug": "project-employees-i",
+      "difficulty": "Easy",
+      "topics": [
+        "Database"
+      ],
+      "patterns": [],
+      "languages": [
+        "mysql"
+      ]
     }
   ]
 }

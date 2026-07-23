@@ -766,5 +766,17 @@
     "runtime": "868 ms",
     "memory": "0B",
     "timestamp": "2026-07-22T07:43:15.572Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1075",
+    "title": "Project Employees I",
+    "slug": "project-employees-i",
+    "difficulty": "Easy",
+    "language": "MySQL",
+    "verdict": "Accepted",
+    "runtime": "539 ms",
+    "memory": "0B",
+    "timestamp": "2026-07-23T06:01:29.457Z"
   }
 ]

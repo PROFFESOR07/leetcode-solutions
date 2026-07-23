@@ -968,5 +968,20 @@
     "runtime": "868 ms",
     "memory": "0B",
     "path": "solutions/Database/1251_Average_Selling_Price/solution.sql"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1075",
+    "title": "Project Employees I",
+    "slug": "project-employees-i",
+    "difficulty": "Easy",
+    "topics": [
+      "Database"
+    ],
+    "language": "MySQL",
+    "timestamp": "2026-07-23T06:01:29.457Z",
+    "runtime": "539 ms",
+    "memory": "0B",
+    "path": "solutions/Database/1075_Project_Employees_I/solution.sql"
   }
 ]
