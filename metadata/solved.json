@@ -983,5 +983,22 @@
     "runtime": "539 ms",
     "memory": "0B",
     "path": "solutions/Database/1075_Project_Employees_I/solution.sql"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "242",
+    "title": "Valid Anagram",
+    "slug": "valid-anagram",
+    "difficulty": "Easy",
+    "topics": [
+      "Hash Table",
+      "String",
+      "Sorting"
+    ],
+    "language": "C++",
+    "timestamp": "2026-07-24T06:31:56.494Z",
+    "runtime": "0 ms",
+    "memory": "9.8 MB",
+    "path": "solutions/Hash_Table/0242_Valid_Anagram/solution.cpp"
   }
 ]
