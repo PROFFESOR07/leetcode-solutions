@@ -1011,8 +1011,8 @@
       "Database"
     ],
     "language": "MySQL",
-    "timestamp": "2026-07-25T05:27:26.458Z",
-    "runtime": "934 ms",
+    "timestamp": "2026-07-25T05:39:58.432Z",
+    "runtime": "1337 ms",
     "memory": "0B",
     "path": "solutions/Database/1633_Percentage_of_Users_Attended_a_Contest/solution.sql"
   }

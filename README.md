@@ -7,7 +7,7 @@ Automatically synced using **LeetCode AutoSync** extension.
 * **Total Solved**: `65`
 * **Current Streak**: `4 days` 🔥
 * **Best Streak**: `14 days` 🏆
-* **Last Synced**: `2026-07-25T05:27:33.252Z`
+* **Last Synced**: `2026-07-25T05:40:04.405Z`
 
 ---
 

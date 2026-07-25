@@ -5,7 +5,7 @@
  * Topics: Database
  * LeetCode URL: https://leetcode.com/problems/percentage-of-users-attended-a-contest/
  * Language: MySQL
- * Submission Date: 2026-07-25T05:27:26.458Z
+ * Submission Date: 2026-07-25T05:39:58.432Z
  */
 
 # Write your MySQL query statement below
