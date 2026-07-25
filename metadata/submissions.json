@@ -790,5 +790,17 @@
     "runtime": "0 ms",
     "memory": "9.8 MB",
     "timestamp": "2026-07-24T06:31:56.494Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1633",
+    "title": "Percentage of Users Attended a Contest",
+    "slug": "percentage-of-users-attended-a-contest",
+    "difficulty": "Easy",
+    "language": "MySQL",
+    "verdict": "Accepted",
+    "runtime": "934 ms",
+    "memory": "0B",
+    "timestamp": "2026-07-25T05:27:26.458Z"
   }
 ]
