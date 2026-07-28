@@ -1015,5 +1015,20 @@
     "runtime": "1337 ms",
     "memory": "0B",
     "path": "solutions/Database/1633_Percentage_of_Users_Attended_a_Contest/solution.sql"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1211",
+    "title": "Queries Quality and Percentage",
+    "slug": "queries-quality-and-percentage",
+    "difficulty": "Easy",
+    "topics": [
+      "Database"
+    ],
+    "language": "MySQL",
+    "timestamp": "2026-07-28T05:47:23.370Z",
+    "runtime": "410 ms",
+    "memory": "0B",
+    "path": "solutions/Database/1211_Queries_Quality_and_Percentage/solution.sql"
   }
 ]

@@ -814,5 +814,17 @@
     "runtime": "1337 ms",
     "memory": "0B",
     "timestamp": "2026-07-25T05:39:58.432Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1211",
+    "title": "Queries Quality and Percentage",
+    "slug": "queries-quality-and-percentage",
+    "difficulty": "Easy",
+    "language": "MySQL",
+    "verdict": "Accepted",
+    "runtime": "410 ms",
+    "memory": "0B",
+    "timestamp": "2026-07-28T05:47:23.370Z"
   }
 ]
