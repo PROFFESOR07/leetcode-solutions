@@ -826,5 +826,17 @@
     "runtime": "410 ms",
     "memory": "0B",
     "timestamp": "2026-07-28T05:47:23.370Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1193",
+    "title": "Monthly Transactions I",
+    "slug": "monthly-transactions-i",
+    "difficulty": "Medium",
+    "language": "MySQL",
+    "verdict": "Accepted",
+    "runtime": "676 ms",
+    "memory": "0B",
+    "timestamp": "2026-07-29T14:21:36.520Z"
   }
 ]

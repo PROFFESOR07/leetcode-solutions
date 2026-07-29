@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-07-28T05:47:28.080Z",
-  "totalSolved": 66,
+  "lastUpdated": "2026-07-29T14:21:41.780Z",
+  "totalSolved": 67,
   "languages": {
     "cpp": 27,
     "c": 1,
     "pythondata": 15,
-    "mysql": 19,
+    "mysql": 20,
     "bash": 4
   },
   "files": {
@@ -75,17 +75,18 @@
     "1075_mysql": "solutions/Database/1075_Project_Employees_I/solution.sql",
     "242_cpp": "solutions/Hash_Table/0242_Valid_Anagram/solution.cpp",
     "1633_mysql": "solutions/Database/1633_Percentage_of_Users_Attended_a_Contest/solution.sql",
-    "1211_mysql": "solutions/Database/1211_Queries_Quality_and_Percentage/solution.sql"
+    "1211_mysql": "solutions/Database/1211_Queries_Quality_and_Percentage/solution.sql",
+    "1193_mysql": "solutions/Database/1193_Monthly_Transactions_I/solution.sql"
   },
   "analytics": {
     "streaks": {
-      "currentStreak": 1,
+      "currentStreak": 2,
       "bestStreak": 14,
-      "lastSolveDate": "2026-07-28"
+      "lastSolveDate": "2026-07-29"
     },
     "difficulties": {
       "easy": 51,
-      "medium": 14,
+      "medium": 15,
       "hard": 1
     },
     "topics": {
@@ -154,8 +155,8 @@
         "accepted": 15
       },
       "Database": {
-        "attempted": 20,
-        "accepted": 19
+        "attempted": 21,
+        "accepted": 20
       },
       "Shell": {
         "attempted": 4,

@@ -1030,5 +1030,20 @@
     "runtime": "410 ms",
     "memory": "0B",
     "path": "solutions/Database/1211_Queries_Quality_and_Percentage/solution.sql"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1193",
+    "title": "Monthly Transactions I",
+    "slug": "monthly-transactions-i",
+    "difficulty": "Medium",
+    "topics": [
+      "Database"
+    ],
+    "language": "MySQL",
+    "timestamp": "2026-07-29T14:21:36.520Z",
+    "runtime": "676 ms",
+    "memory": "0B",
+    "path": "solutions/Database/1193_Monthly_Transactions_I/solution.sql"
   }
 ]

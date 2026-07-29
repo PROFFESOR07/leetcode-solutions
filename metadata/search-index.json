@@ -876,6 +876,19 @@
       "languages": [
         "mysql"
       ]
+    },
+    {
+      "id": "1193",
+      "title": "Monthly Transactions I",
+      "slug": "monthly-transactions-i",
+      "difficulty": "Medium",
+      "topics": [
+        "Database"
+      ],
+      "patterns": [],
+      "languages": [
+        "mysql"
+      ]
     }
   ]
 }
