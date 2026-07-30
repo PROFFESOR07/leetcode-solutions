@@ -1045,5 +1045,20 @@
     "runtime": "676 ms",
     "memory": "0B",
     "path": "solutions/Database/1193_Monthly_Transactions_I/solution.sql"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1174",
+    "title": "Immediate Food Delivery II",
+    "slug": "immediate-food-delivery-ii",
+    "difficulty": "Medium",
+    "topics": [
+      "Database"
+    ],
+    "language": "MySQL",
+    "timestamp": "2026-07-30T18:19:34.798Z",
+    "runtime": "657 ms",
+    "memory": "0B",
+    "path": "solutions/Database/1174_Immediate_Food_Delivery_II/solution.sql"
   }
 ]

@@ -889,6 +889,19 @@
       "languages": [
         "mysql"
       ]
+    },
+    {
+      "id": "1174",
+      "title": "Immediate Food Delivery II",
+      "slug": "immediate-food-delivery-ii",
+      "difficulty": "Medium",
+      "topics": [
+        "Database"
+      ],
+      "patterns": [],
+      "languages": [
+        "mysql"
+      ]
     }
   ]
 }

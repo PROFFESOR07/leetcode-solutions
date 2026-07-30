@@ -838,5 +838,17 @@
     "runtime": "676 ms",
     "memory": "0B",
     "timestamp": "2026-07-29T14:21:36.520Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1174",
+    "title": "Immediate Food Delivery II",
+    "slug": "immediate-food-delivery-ii",
+    "difficulty": "Medium",
+    "language": "MySQL",
+    "verdict": "Accepted",
+    "runtime": "657 ms",
+    "memory": "0B",
+    "timestamp": "2026-07-30T18:19:34.798Z"
   }
 ]

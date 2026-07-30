@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-07-29T14:21:41.780Z",
-  "totalSolved": 67,
+  "lastUpdated": "2026-07-30T18:19:40.136Z",
+  "totalSolved": 68,
   "languages": {
     "cpp": 27,
     "c": 1,
     "pythondata": 15,
-    "mysql": 20,
+    "mysql": 21,
     "bash": 4
   },
   "files": {
@@ -76,17 +76,18 @@
     "242_cpp": "solutions/Hash_Table/0242_Valid_Anagram/solution.cpp",
     "1633_mysql": "solutions/Database/1633_Percentage_of_Users_Attended_a_Contest/solution.sql",
     "1211_mysql": "solutions/Database/1211_Queries_Quality_and_Percentage/solution.sql",
-    "1193_mysql": "solutions/Database/1193_Monthly_Transactions_I/solution.sql"
+    "1193_mysql": "solutions/Database/1193_Monthly_Transactions_I/solution.sql",
+    "1174_mysql": "solutions/Database/1174_Immediate_Food_Delivery_II/solution.sql"
   },
   "analytics": {
     "streaks": {
-      "currentStreak": 2,
+      "currentStreak": 3,
       "bestStreak": 14,
-      "lastSolveDate": "2026-07-29"
+      "lastSolveDate": "2026-07-30"
     },
     "difficulties": {
       "easy": 51,
-      "medium": 15,
+      "medium": 16,
       "hard": 1
     },
     "topics": {
@@ -155,8 +156,8 @@
         "accepted": 15
       },
       "Database": {
-        "attempted": 21,
-        "accepted": 20
+        "attempted": 22,
+        "accepted": 21
       },
       "Shell": {
         "attempted": 4,
