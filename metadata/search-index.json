@@ -902,6 +902,19 @@
       "languages": [
         "mysql"
       ]
+    },
+    {
+      "id": "550",
+      "title": "Game Play Analysis IV",
+      "slug": "game-play-analysis-iv",
+      "difficulty": "Medium",
+      "topics": [
+        "Database"
+      ],
+      "patterns": [],
+      "languages": [
+        "mysql"
+      ]
     }
   ]
 }

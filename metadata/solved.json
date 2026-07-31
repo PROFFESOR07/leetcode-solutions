@@ -1060,5 +1060,20 @@
     "runtime": "657 ms",
     "memory": "0B",
     "path": "solutions/Database/1174_Immediate_Food_Delivery_II/solution.sql"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "550",
+    "title": "Game Play Analysis IV",
+    "slug": "game-play-analysis-iv",
+    "difficulty": "Medium",
+    "topics": [
+      "Database"
+    ],
+    "language": "MySQL",
+    "timestamp": "2026-07-31T06:08:02.586Z",
+    "runtime": "573 ms",
+    "memory": "0B",
+    "path": "solutions/Database/0550_Game_Play_Analysis_IV/solution.sql"
   }
 ]
