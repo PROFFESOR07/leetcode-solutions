@@ -862,5 +862,17 @@
     "runtime": "573 ms",
     "memory": "0B",
     "timestamp": "2026-07-31T06:08:02.586Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "2356",
+    "title": "Number of Unique Subjects Taught by Each Teacher",
+    "slug": "number-of-unique-subjects-taught-by-each-teacher",
+    "difficulty": "Easy",
+    "language": "MySQL",
+    "verdict": "Accepted",
+    "runtime": "690 ms",
+    "memory": "0B",
+    "timestamp": "2026-08-01T11:45:10.608Z"
   }
 ]

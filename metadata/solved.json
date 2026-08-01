@@ -1075,5 +1075,20 @@
     "runtime": "573 ms",
     "memory": "0B",
     "path": "solutions/Database/0550_Game_Play_Analysis_IV/solution.sql"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "2356",
+    "title": "Number of Unique Subjects Taught by Each Teacher",
+    "slug": "number-of-unique-subjects-taught-by-each-teacher",
+    "difficulty": "Easy",
+    "topics": [
+      "Database"
+    ],
+    "language": "MySQL",
+    "timestamp": "2026-08-01T11:45:10.608Z",
+    "runtime": "690 ms",
+    "memory": "0B",
+    "path": "solutions/Database/2356_Number_of_Unique_Subjects_Taught_by_Each_Teacher/solution.sql"
   }
 ]
