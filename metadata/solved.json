@@ -1090,5 +1090,20 @@
     "runtime": "690 ms",
     "memory": "0B",
     "path": "solutions/Database/2356_Number_of_Unique_Subjects_Taught_by_Each_Teacher/solution.sql"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1141",
+    "title": "User Activity for the Past 30 Days I",
+    "slug": "user-activity-for-the-past-30-days-i",
+    "difficulty": "Easy",
+    "topics": [
+      "Database"
+    ],
+    "language": "MySQL",
+    "timestamp": "2026-08-04T17:16:03.802Z",
+    "runtime": "569 ms",
+    "memory": "0B",
+    "path": "solutions/Database/1141_User_Activity_for_the_Past_30_Days_I/solution.sql"
   }
 ]
