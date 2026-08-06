@@ -4,7 +4,7 @@
 
 | Topic | Attempted | Accepted | Acceptance Rate |
 | :--- | :--- | :--- | :--- |
-| Database | `25` | `24` | `96%` |
+| Database | `26` | `25` | `96%` |
 | Uncategorized | `15` | `15` | `100%` |
 | Math | `11` | `11` | `100%` |
 | Recursion | `8` | `8` | `100%` |

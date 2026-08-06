@@ -1105,5 +1105,20 @@
     "runtime": "569 ms",
     "memory": "0B",
     "path": "solutions/Database/1141_User_Activity_for_the_Past_30_Days_I/solution.sql"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1070",
+    "title": "Product Sales Analysis III",
+    "slug": "product-sales-analysis-iii",
+    "difficulty": "Medium",
+    "topics": [
+      "Database"
+    ],
+    "language": "MySQL",
+    "timestamp": "2026-08-06T13:42:25.188Z",
+    "runtime": "857 ms",
+    "memory": "0B",
+    "path": "solutions/Database/1070_Product_Sales_Analysis_III/solution.sql"
   }
 ]
