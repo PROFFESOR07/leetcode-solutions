@@ -898,5 +898,17 @@
     "runtime": "857 ms",
     "memory": "0B",
     "timestamp": "2026-08-06T13:42:25.188Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "88",
+    "title": "Merge Sorted Array",
+    "slug": "merge-sorted-array",
+    "difficulty": "Easy",
+    "language": "C++",
+    "verdict": "Accepted",
+    "runtime": "0 ms",
+    "memory": "12.5 MB",
+    "timestamp": "2026-12-06T08:29:15.979Z"
   }
 ]

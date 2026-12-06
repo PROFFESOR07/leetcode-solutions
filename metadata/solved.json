@@ -1120,5 +1120,22 @@
     "runtime": "857 ms",
     "memory": "0B",
     "path": "solutions/Database/1070_Product_Sales_Analysis_III/solution.sql"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "88",
+    "title": "Merge Sorted Array",
+    "slug": "merge-sorted-array",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "Two Pointers",
+      "Sorting"
+    ],
+    "language": "C++",
+    "timestamp": "2026-12-06T08:29:15.979Z",
+    "runtime": "0 ms",
+    "memory": "12.5 MB",
+    "path": "solutions/Array/0088_Merge_Sorted_Array/solution.cpp"
   }
 ]
