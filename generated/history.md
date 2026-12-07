@@ -17,6 +17,7 @@ Timeline of all solved questions (ordered by ID):
 | 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | **Medium** | Array, Backtracking | `C++` | [View Solution](../solutions/Array/0040_Combination_Sum_II/solution.cpp) | 2 Jul 2026 |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | **Medium** | Math, Recursion | `C` | [View Solution](../solutions/Math/0050_Powx_n/solution.c) | 22 Jun 2026 |
 | 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | **Medium** | Linked List, Two Pointers | `C++` | [View Solution](../solutions/Linked_List/0061_Rotate_List/solution.cpp) | 22 Jun 2026 |
+| 66 | [Plus One](https://leetcode.com/problems/plus-one/) | **Easy** | Array, Math | `C++` | [View Solution](../solutions/Array/0066_Plus_One/solution.cpp) | 8 Dec 2026 |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | **Easy** | Array, Two Pointers, Sorting | `C++` | [View Solution](../solutions/Array/0088_Merge_Sorted_Array/solution.cpp) | 6 Dec 2026 |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | **Easy** | Array, Dynamic Programming | `C++` | [View Solution](../solutions/Array/0121_Best_Time_to_Buy_and_Sell_Stock/solution.cpp) | 25 Jun 2026 |
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | **Medium** | Two Pointers, String | `C++` | [View Solution](../solutions/Two_Pointers/0151_Reverse_Words_in_a_String/solution.cpp) | 30 Jun 2026 |

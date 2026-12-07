@@ -1137,5 +1137,21 @@
     "runtime": "0 ms",
     "memory": "12.5 MB",
     "path": "solutions/Array/0088_Merge_Sorted_Array/solution.cpp"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "66",
+    "title": "Plus One",
+    "slug": "plus-one",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "Math"
+    ],
+    "language": "C++",
+    "timestamp": "2026-12-07T20:28:59.722Z",
+    "runtime": "0 ms",
+    "memory": "11.6 MB",
+    "path": "solutions/Array/0066_Plus_One/solution.cpp"
   }
 ]

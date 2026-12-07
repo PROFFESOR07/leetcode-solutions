@@ -4,7 +4,7 @@ Paradigms detected based on topic mappings:
 
 | Pattern | Solved Count |
 | :--- | :--- |
-| TwoPointers | `15` |
+| TwoPointers | `16` |
 | DynamicProgramming | `4` |
 | FastSlowPointers | `3` |
 | Backtracking | `3` |
