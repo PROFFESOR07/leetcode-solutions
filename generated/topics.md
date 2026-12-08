@@ -6,14 +6,14 @@
 | :--- | :--- | :--- | :--- |
 | Database | `26` | `25` | `96%` |
 | Uncategorized | `15` | `15` | `100%` |
+| Array | `14` | `12` | `86%` |
 | Math | `12` | `12` | `100%` |
-| Array | `13` | `11` | `85%` |
-| Two Pointers | `9` | `9` | `100%` |
+| Two Pointers | `10` | `10` | `100%` |
 | Recursion | `8` | `8` | `100%` |
 | String | `8` | `8` | `100%` |
 | Hash Table | `7` | `5` | `71%` |
+| Sorting | `5` | `5` | `100%` |
 | Dynamic Programming | `4` | `4` | `100%` |
-| Sorting | `4` | `4` | `100%` |
 | Shell | `4` | `4` | `100%` |
 | Linked List | `3` | `3` | `100%` |
 | Backtracking | `3` | `3` | `100%` |

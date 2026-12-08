@@ -12,6 +12,7 @@ Timeline of all solved questions (ordered by ID):
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | **Easy** | Math | `C++` | [View Solution](../solutions/Math/0009_Palindrome_Number/solution.cpp) | 22 Jun 2026 |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | **Medium** | Array, Two Pointers, Greedy | `C++` | [View Solution](../solutions/Array/0011_Container_With_Most_Water/solution.cpp) | 8 Dec 2026 |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | **Medium** | Array, Two Pointers, Sorting | `C++` | [View Solution](../solutions/Array/0015_3Sum/solution.cpp) | 8 Dec 2026 |
+| 18 | [4Sum](https://leetcode.com/problems/4sum/) | **Medium** | Array, Two Pointers, Sorting | `C++` | [View Solution](../solutions/Array/0018_4Sum/solution.cpp) | 8 Dec 2026 |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | **Medium** | String, Dynamic Programming, Backtracking | `C++` | [View Solution](../solutions/String/0022_Generate_Parentheses/solution.cpp) | 23 Jun 2026 |
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | **Hard** | Linked List, Recursion | `C++` | [View Solution](../solutions/Linked_List/0025_Reverse_Nodes_in_k_Group/solution.cpp) | 23 Jun 2026 |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | **Easy** | Array, Two Pointers | `C++` | [View Solution](../solutions/Array/0027_Remove_Element/solution.cpp) | 24 Jun 2026 |

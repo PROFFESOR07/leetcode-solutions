@@ -1187,5 +1187,22 @@
     "runtime": "1 ms",
     "memory": "62.8 MB",
     "path": "solutions/Array/0011_Container_With_Most_Water/solution.cpp"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "18",
+    "title": "4Sum",
+    "slug": "4sum",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Two Pointers",
+      "Sorting"
+    ],
+    "language": "C++",
+    "timestamp": "2026-12-08T16:40:31.102Z",
+    "runtime": "28 ms",
+    "memory": "17.6 MB",
+    "path": "solutions/Array/0018_4Sum/solution.cpp"
   }
 ]

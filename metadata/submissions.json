@@ -946,5 +946,17 @@
     "runtime": "1 ms",
     "memory": "62.8 MB",
     "timestamp": "2026-12-08T11:22:56.464Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "18",
+    "title": "4Sum",
+    "slug": "4sum",
+    "difficulty": "Medium",
+    "language": "C++",
+    "verdict": "Accepted",
+    "runtime": "28 ms",
+    "memory": "17.6 MB",
+    "timestamp": "2026-12-08T16:40:31.102Z"
   }
 ]

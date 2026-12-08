@@ -1013,6 +1013,21 @@
       "languages": [
         "c++"
       ]
+    },
+    {
+      "id": "18",
+      "title": "4Sum",
+      "slug": "4sum",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "patterns": [],
+      "languages": [
+        "c++"
+      ]
     }
   ]
 }
