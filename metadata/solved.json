@@ -1170,5 +1170,22 @@
     "runtime": "45 ms",
     "memory": "29.2 MB",
     "path": "solutions/Array/0015_3Sum/solution.cpp"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "11",
+    "title": "Container With Most Water",
+    "slug": "container-with-most-water",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Two Pointers",
+      "Greedy"
+    ],
+    "language": "C++",
+    "timestamp": "2026-12-08T11:22:56.464Z",
+    "runtime": "1 ms",
+    "memory": "62.8 MB",
+    "path": "solutions/Array/0011_Container_With_Most_Water/solution.cpp"
   }
 ]

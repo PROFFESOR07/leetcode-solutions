@@ -934,5 +934,17 @@
     "runtime": "45 ms",
     "memory": "29.2 MB",
     "timestamp": "2026-12-08T11:06:27.904Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "11",
+    "title": "Container With Most Water",
+    "slug": "container-with-most-water",
+    "difficulty": "Medium",
+    "language": "C++",
+    "verdict": "Accepted",
+    "runtime": "1 ms",
+    "memory": "62.8 MB",
+    "timestamp": "2026-12-08T11:22:56.464Z"
   }
 ]

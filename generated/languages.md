@@ -4,7 +4,7 @@ Distribution of solved problems:
 
 | Language | Solves |
 | :--- | :--- |
-| CPP | `30` |
+| CPP | `31` |
 | MYSQL | `25` |
 | PYTHONDATA | `15` |
 | BASH | `4` |

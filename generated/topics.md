@@ -7,9 +7,9 @@
 | Database | `26` | `25` | `96%` |
 | Uncategorized | `15` | `15` | `100%` |
 | Math | `12` | `12` | `100%` |
-| Array | `12` | `10` | `83%` |
+| Array | `13` | `11` | `85%` |
+| Two Pointers | `9` | `9` | `100%` |
 | Recursion | `8` | `8` | `100%` |
-| Two Pointers | `8` | `8` | `100%` |
 | String | `8` | `8` | `100%` |
 | Hash Table | `7` | `5` | `71%` |
 | Dynamic Programming | `4` | `4` | `100%` |
@@ -25,6 +25,7 @@
 | Sliding Window | `1` | `1` | `100%` |
 | Memoization | `1` | `1` | `100%` |
 | Prefix Sum | `1` | `1` | `100%` |
+| Greedy | `1` | `1` | `100%` |
 
 ## Analytics Insights
 
