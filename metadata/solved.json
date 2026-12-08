@@ -1153,5 +1153,22 @@
     "runtime": "0 ms",
     "memory": "11.6 MB",
     "path": "solutions/Array/0066_Plus_One/solution.cpp"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "15",
+    "title": "3Sum",
+    "slug": "3sum",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Two Pointers",
+      "Sorting"
+    ],
+    "language": "C++",
+    "timestamp": "2026-12-08T11:06:27.904Z",
+    "runtime": "45 ms",
+    "memory": "29.2 MB",
+    "path": "solutions/Array/0015_3Sum/solution.cpp"
   }
 ]

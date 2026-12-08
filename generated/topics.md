@@ -7,16 +7,16 @@
 | Database | `26` | `25` | `96%` |
 | Uncategorized | `15` | `15` | `100%` |
 | Math | `12` | `12` | `100%` |
-| Array | `11` | `9` | `82%` |
+| Array | `12` | `10` | `83%` |
 | Recursion | `8` | `8` | `100%` |
+| Two Pointers | `8` | `8` | `100%` |
 | String | `8` | `8` | `100%` |
-| Two Pointers | `7` | `7` | `100%` |
 | Hash Table | `7` | `5` | `71%` |
 | Dynamic Programming | `4` | `4` | `100%` |
+| Sorting | `4` | `4` | `100%` |
 | Shell | `4` | `4` | `100%` |
 | Linked List | `3` | `3` | `100%` |
 | Backtracking | `3` | `3` | `100%` |
-| Sorting | `3` | `3` | `100%` |
 | Brainteaser | `2` | `2` | `100%` |
 | Game Theory | `2` | `2` | `100%` |
 | Bit Manipulation | `2` | `2` | `100%` |
@@ -30,5 +30,5 @@
 
 * **Strongest Topics (>=3 solves)**: `Linked List`, `Math`, `Recursion` 💪
 * **Weakest Topics (>=3 attempts)**: `Hash Table`, `Array`, `Database` ⚠️
-* **Most Practiced Topics**: `Database`, `Uncategorized`, `Math` 🚀
+* **Most Practiced Topics**: `Database`, `Uncategorized`, `Array` 🚀
 * **Least Practiced Topics**: `Divide and Conquer`, `Counting`, `Sliding Window` 🔍

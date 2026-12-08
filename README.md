@@ -4,10 +4,10 @@ Automatically synced using **LeetCode AutoSync** extension.
 
 ## 📊 Quick Overview
 
-* **Total Solved**: `74`
-* **Current Streak**: `2 days` 🔥
+* **Total Solved**: `75`
+* **Current Streak**: `3 days` 🔥
 * **Best Streak**: `14 days` 🏆
-* **Last Synced**: `2026-12-07T20:29:04.545Z`
+* **Last Synced**: `2026-12-08T11:06:33.507Z`
 
 ---
 
