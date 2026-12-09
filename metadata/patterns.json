@@ -1,8 +1,8 @@
 {
-  "TwoPointers": 22,
+  "TwoPointers": 23,
   "FastSlowPointers": 3,
   "DynamicProgramming": 4,
   "Backtracking": 3,
-  "SlidingWindow": 1,
+  "SlidingWindow": 2,
   "GreedyPattern": 1
 }

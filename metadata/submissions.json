@@ -958,5 +958,17 @@
     "runtime": "28 ms",
     "memory": "17.6 MB",
     "timestamp": "2026-12-08T16:40:31.102Z"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1423",
+    "title": "Maximum Points You Can Obtain from Cards",
+    "slug": "maximum-points-you-can-obtain-from-cards",
+    "difficulty": "Medium",
+    "language": "C++",
+    "verdict": "Accepted",
+    "runtime": "0 ms",
+    "memory": "46.3 MB",
+    "timestamp": "2026-12-09T09:05:57.260Z"
   }
 ]

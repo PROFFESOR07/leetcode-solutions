@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-08T16:40:41.910Z",
-  "totalSolved": 77,
+  "lastUpdated": "2026-12-09T09:06:03.625Z",
+  "totalSolved": 78,
   "languages": {
-    "cpp": 32,
+    "cpp": 33,
     "c": 1,
     "pythondata": 15,
     "mysql": 25,
@@ -86,23 +86,24 @@
     "66_cpp": "solutions/Array/0066_Plus_One/solution.cpp",
     "15_cpp": "solutions/Array/0015_3Sum/solution.cpp",
     "11_cpp": "solutions/Array/0011_Container_With_Most_Water/solution.cpp",
-    "18_cpp": "solutions/Array/0018_4Sum/solution.cpp"
+    "18_cpp": "solutions/Array/0018_4Sum/solution.cpp",
+    "1423_cpp": "solutions/Array/1423_Maximum_Points_You_Can_Obtain_from_Cards/solution.cpp"
   },
   "analytics": {
     "streaks": {
-      "currentStreak": 3,
+      "currentStreak": 4,
       "bestStreak": 14,
-      "lastSolveDate": "2026-12-08"
+      "lastSolveDate": "2026-12-09"
     },
     "difficulties": {
       "easy": 55,
-      "medium": 21,
+      "medium": 22,
       "hard": 1
     },
     "topics": {
       "Array": {
-        "attempted": 14,
-        "accepted": 12
+        "attempted": 15,
+        "accepted": 13
       },
       "Hash Table": {
         "attempted": 7,
@@ -157,8 +158,8 @@
         "accepted": 1
       },
       "Sliding Window": {
-        "attempted": 1,
-        "accepted": 1
+        "attempted": 2,
+        "accepted": 2
       },
       "Uncategorized": {
         "attempted": 15,
@@ -181,8 +182,8 @@
         "accepted": 1
       },
       "Prefix Sum": {
-        "attempted": 1,
-        "accepted": 1
+        "attempted": 2,
+        "accepted": 2
       },
       "Greedy": {
         "attempted": 1,
@@ -190,11 +191,11 @@
       }
     },
     "patterns": {
-      "TwoPointers": 22,
+      "TwoPointers": 23,
       "FastSlowPointers": 3,
       "DynamicProgramming": 4,
       "Backtracking": 3,
-      "SlidingWindow": 1,
+      "SlidingWindow": 2,
       "GreedyPattern": 1
     }
   }

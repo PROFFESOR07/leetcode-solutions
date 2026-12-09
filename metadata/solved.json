@@ -1204,5 +1204,22 @@
     "runtime": "28 ms",
     "memory": "17.6 MB",
     "path": "solutions/Array/0018_4Sum/solution.cpp"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "1423",
+    "title": "Maximum Points You Can Obtain from Cards",
+    "slug": "maximum-points-you-can-obtain-from-cards",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Sliding Window",
+      "Prefix Sum"
+    ],
+    "language": "C++",
+    "timestamp": "2026-12-09T09:05:57.260Z",
+    "runtime": "0 ms",
+    "memory": "46.3 MB",
+    "path": "solutions/Array/1423_Maximum_Points_You_Can_Obtain_from_Cards/solution.cpp"
   }
 ]
