@@ -30,6 +30,7 @@ Timeline of all solved questions (ordered by ID):
 | 194 | [Transpose File](https://leetcode.com/problems/transpose-file/) | **Medium** | Shell | `Bash` | [View Solution](../solutions/Shell/0194_Transpose_File/solution.sh) | 26 Jun 2026 |
 | 195 | [Tenth Line](https://leetcode.com/problems/tenth-line/) | **Easy** | Shell | `Bash` | [View Solution](../solutions/Shell/0195_Tenth_Line/solution.sh) | 26 Jun 2026 |
 | 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | **Easy** | Database | `MySQL` | [View Solution](../solutions/Database/0197_Rising_Temperature/solution.sql) | 28 Jun 2026 |
+| 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | **Easy** | Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm | `C++` | [View Solution](../solutions/Hash_Table/0202_Happy_Number/solution.cpp) | 10 Dec 2026 |
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | **Easy** | Math, Bit Manipulation, Recursion | `C++` | [View Solution](../solutions/Math/0231_Power_of_Two/solution.cpp) | 27 Jun 2026 |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | **Medium** | Array, Prefix Sum | `C++` | [View Solution](../solutions/Array/0238_Product_of_Array_Except_Self/solution.cpp) | 1 Jul 2026 |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | **Easy** | Hash Table, String, Sorting | `C++` | [View Solution](../solutions/Hash_Table/0242_Valid_Anagram/solution.cpp) | 24 Jul 2026 |

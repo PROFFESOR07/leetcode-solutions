@@ -1221,5 +1221,23 @@
     "runtime": "0 ms",
     "memory": "46.3 MB",
     "path": "solutions/Array/1423_Maximum_Points_You_Can_Obtain_from_Cards/solution.cpp"
+  },
+  {
+    "schemaVersion": 1,
+    "frontendId": "202",
+    "title": "Happy Number",
+    "slug": "happy-number",
+    "difficulty": "Easy",
+    "topics": [
+      "Hash Table",
+      "Math",
+      "Two Pointers",
+      "Floyd's Cycle Finding Algorithm"
+    ],
+    "language": "C++",
+    "timestamp": "2026-12-10T09:08:55.287Z",
+    "runtime": "0 ms",
+    "memory": "7.8 MB",
+    "path": "solutions/Hash_Table/0202_Happy_Number/solution.cpp"
   }
 ]

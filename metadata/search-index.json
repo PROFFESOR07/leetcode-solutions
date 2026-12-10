@@ -1043,6 +1043,22 @@
       "languages": [
         "c++"
       ]
+    },
+    {
+      "id": "202",
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "Math",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "patterns": [],
+      "languages": [
+        "c++"
+      ]
     }
   ]
 }

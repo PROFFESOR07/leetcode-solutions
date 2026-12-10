@@ -7,11 +7,11 @@
 | Database | `26` | `25` | `96%` |
 | Uncategorized | `15` | `15` | `100%` |
 | Array | `15` | `13` | `87%` |
-| Math | `12` | `12` | `100%` |
-| Two Pointers | `10` | `10` | `100%` |
+| Math | `13` | `13` | `100%` |
+| Two Pointers | `11` | `11` | `100%` |
 | Recursion | `8` | `8` | `100%` |
 | String | `8` | `8` | `100%` |
-| Hash Table | `7` | `5` | `71%` |
+| Hash Table | `8` | `6` | `75%` |
 | Sorting | `5` | `5` | `100%` |
 | Dynamic Programming | `4` | `4` | `100%` |
 | Shell | `4` | `4` | `100%` |
@@ -26,6 +26,7 @@
 | Counting | `1` | `1` | `100%` |
 | Memoization | `1` | `1` | `100%` |
 | Greedy | `1` | `1` | `100%` |
+| Floyd's Cycle Finding Algorithm | `1` | `1` | `100%` |
 
 ## Analytics Insights
 
